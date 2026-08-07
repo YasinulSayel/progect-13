@@ -1,0 +1,1708 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    
+    <!-- Your CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/animation.css">
+</head>
+<body>
+
+<!-- ==========================================
+     Navbar Start
+========================================== -->
+
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top custom-navbar">
+
+    <div class="container">
+
+        <!-- Logo -->
+        <a class="navbar-brand fw-bold fs-3" href="index.html">
+            <span class="text-success">Fresh</span>Mart
+        </a>
+
+        <!-- Mobile Toggle -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+
+            <span class="navbar-toggler-icon"></span>
+
+        </button>
+
+        <!-- Navbar -->
+        <div class="collapse navbar-collapse" id="mainNavbar">
+
+            <!-- Menu -->
+            <ul class="navbar-nav mx-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="index.html">
+                        Home
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="shop.html">
+                        Shop
+                    </a>
+                </li>
+
+                <li class="nav-item dropdown">
+
+                    <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">
+
+                        Categories
+
+                    </a>
+
+                    <ul class="dropdown-menu">
+
+                        <li>
+                            <a class="dropdown-item" href="#">
+                                Fruits
+                            </a>
+                        </li>
+
+                        <li>
+                            <a class="dropdown-item" href="#">
+                                Vegetables
+                            </a>
+                        </li>
+
+                        <li>
+                            <a class="dropdown-item" href="#">
+                                Dairy
+                            </a>
+                        </li>
+
+                        <li>
+                            <a class="dropdown-item" href="#">
+                                Bakery
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="about.html">
+                        About
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="contact.html">
+                        Contact
+                    </a>
+                </li>
+
+            </ul>
+
+            <!-- Search -->
+            <form class="d-flex me-3">
+
+                <input class="form-control" type="search" placeholder="Search groceries...">
+
+            </form>
+
+            <!-- Icons -->
+            <div class="d-flex align-items-center gap-3">
+
+                <a href="#" class="text-dark fs-5">
+                    <i class="bi bi-heart"></i>
+                </a>
+
+                <a href="cart.html" class="text-dark fs-5 position-relative">
+
+                    <i class="bi bi-cart3"></i>
+
+                    <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+
+                        0
+
+                    </span>
+
+                </a>
+
+                <a href="login.html" class="btn btn-success rounded-pill px-4">
+
+                    Login
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</nav>
+
+<!-- ==========================================
+     Navbar End
+========================================== -->
+<input
+    class="form-control"
+    type="search"
+    placeholder="Search groceries..."
+    aria-label="Search">
+<!-- ==========================================
+     HERO SECTION
+========================================== -->
+
+<section class="hero-section">
+
+    <div class="container">
+
+        <div class="row align-items-center">
+
+            <!-- Left Content -->
+            <div class="col-lg-6">
+
+                <span class="hero-badge">
+                    🛒 Fresh & Organic Everyday
+                </span>
+
+                <h1 class="hero-title mt-4">
+                    Fresh Groceries
+                    <span>Delivered</span>
+                    To Your Door
+                </h1>
+
+                <p class="hero-text mt-4">
+
+                    Shop fresh fruits, vegetables, dairy products,
+                    beverages, snacks and daily essentials at the
+                    best prices with fast delivery.
+
+                </p>
+
+                <div class="hero-buttons mt-5">
+
+                    <a href="shop.html" class="btn btn-success btn-lg me-3">
+
+                        Shop Now
+
+                    </a>
+
+                    <a href="about.html" class="btn btn-outline-success btn-lg">
+
+                        Learn More
+
+                    </a>
+
+                </div>
+
+                <!-- Statistics -->
+
+                <div class="hero-stats mt-5">
+
+                    <div>
+
+                        <h3>500+</h3>
+
+                        <p>Products</p>
+
+                    </div>
+
+                    <div>
+
+                        <h3>15K+</h3>
+
+                        <p>Customers</p>
+
+                    </div>
+
+                    <div>
+
+                        <h3>24/7</h3>
+
+                        <p>Support</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Right Image -->
+
+            <div class="col-lg-6">
+
+                <div class="hero-image-wrapper">
+
+                    <img
+                        src="images/hero-grocery.png"
+                        class="img-fluid hero-image"
+                        alt="Fresh Grocery">
+
+                    <!-- Floating Card -->
+
+                    <div class="floating-card card-1">
+
+                        🍎 Fresh Fruits
+
+                    </div>
+
+                    <div class="floating-card card-2">
+
+                        🚚 Free Delivery
+
+                    </div>
+
+                    <div class="floating-card card-3">
+
+                        ⭐ Premium Quality
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==========================================
+     CATEGORIES SECTION
+========================================== -->
+
+<section class="categories-section py-5">
+
+    <div class="container">
+
+        <!-- Section Header -->
+        <div class="section-title text-center mb-5">
+
+            <span class="section-badge">
+                Shop by Category
+            </span>
+
+            <h2 class="mt-3">
+                Browse Popular Categories
+            </h2>
+
+            <p class="text-muted">
+                Find everything you need from fresh produce to daily essentials.
+            </p>
+
+        </div>
+
+        <div class="row g-4">
+
+            <!-- Fruits -->
+            <div class="category-card">
+
+    <img src="images/categories/fruits.png"
+         class="img-fluid"
+         alt="Fruits">
+
+    <h5>Fruits</h5>
+
+    <p>120+ Items</p>
+
+    <div class="category-arrow">
+
+        <i class="bi bi-arrow-right"></i>
+
+    </div>
+
+</div>
+
+            <!-- Vegetables -->
+            
+
+                <div class="category-card">
+
+    <img src="images/categories/fruits.png"
+         class="img-fluid"
+         alt="Fruits">
+
+    <h5>Vegetables</h5>
+
+    <p>90+ Items</p>
+
+    <div class="category-arrow">
+
+        <i class="bi bi-arrow-right"></i>
+
+    </div>
+
+</div>
+
+            </div>
+
+            <!-- Dairy -->
+            
+ <div class="category-card">
+
+    <img src="images/categories/fruits.png"
+         class="img-fluid"
+         alt="Fruits">
+
+    <h5>Dairy</h5>
+
+    <p>90+ Items</p>
+
+    <div class="category-arrow">
+
+        <i class="bi bi-arrow-right"></i>
+
+    </div>
+            </div>
+
+            <!-- Bakery -->
+            
+
+                
+                <div class="category-card">
+
+    <img src="images/categories/fruits.png"
+         class="img-fluid"
+         alt="Fruits">
+
+    <h5>Bakery</h5>
+
+    <p>50+ Items</p>
+
+    <div class="category-arrow">
+        <i class="bi bi-arrow-right"></i>
+    </div>
+
+</div>
+
+            </div>
+
+            <!-- Beverages -->
+            <div class="category-card">
+
+    <img src="images/categories/fruits.png"
+         class="img-fluid"
+         alt="Fruits">
+
+    <h5>Beverages</h5>
+
+    <p>75+ Items</p>
+
+    <div class="category-arrow">
+        <i class="bi bi-arrow-right"></i>
+    </div>
+
+</div>
+
+            </div>
+
+            <!-- Household -->
+         <div class="category-card">
+
+          <img src="images/categories/fruits.png"class="img-fluid"alt="Fruits">
+          <h5>Household</h5>
+
+          <p>140+ Items</p>
+
+               <div class="category-arrow">
+        <i class="bi bi-arrow-right"></i>
+    </div>
+
+</div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ==========================================
+     FEATURED PRODUCTS
+========================================== -->
+
+<section class="featured-products py-5">
+
+    <div class="container">
+
+        <!-- Section Title -->
+
+        <div class="section-title text-center">
+
+            <span class="section-badge">
+
+                Best Selling
+
+            </span>
+
+            <h2>
+
+                Featured Products
+
+            </h2>
+
+            <p>
+
+                Fresh, healthy and affordable products picked just for you.
+
+            </p>
+
+        </div>
+
+        <div class="row g-4">
+
+            <!-- Product 1 -->
+
+            <div class="col-lg-3 col-md-6">
+
+                <div class="product-card">
+
+                    <span class="discount-badge">
+
+                        -20%
+
+                    </span>
+
+                    <button class="wishlist-btn">
+
+                        <i class="bi bi-heart"></i>
+
+                    </button>
+
+                    <img
+                        src="https://placehold.co/300x300?text=Fresh+Apple"
+                        class="img-fluid product-image"
+                        alt="Apple">
+
+                    <div class="product-content">
+
+                        <small class="product-category">
+
+                            Fruits
+
+                        </small>
+
+                        <h5>
+
+                            Fresh Red Apple
+
+                        </h5>
+
+                        <div class="product-rating">
+
+                            ⭐⭐⭐⭐⭐
+
+                            <span>(45)</span>
+
+                        </div>
+
+                        <div class="product-price">
+
+                            <span class="new-price">$4.99</span>
+
+                            <span class="old-price">$5.99</span>
+
+                        </div>
+
+                        <button class="btn btn-success w-100 mt-3">
+
+                            <i class="bi bi-cart-plus"></i>
+
+                            Add To Cart
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Product 2 -->
+
+            <div class="col-lg-3 col-md-6">
+
+                <div class="product-card">
+
+                    <span class="discount-badge">
+
+                        -15%
+
+                    </span>
+
+                    <button class="wishlist-btn">
+
+                        <i class="bi bi-heart"></i>
+
+                    </button>
+
+                    <img
+                        src="https://placehold.co/300x300?text=Organic+Milk"
+                        class="img-fluid product-image"
+                        alt="Milk">
+
+                    <div class="product-content">
+
+                        <small class="product-category">
+
+                            Dairy
+
+                        </small>
+
+                        <h5>
+
+                            Organic Milk
+
+                        </h5>
+
+                        <div class="product-rating">
+
+                            ⭐⭐⭐⭐⭐
+
+                            <span>(32)</span>
+
+                        </div>
+
+                        <div class="product-price">
+
+                            <span class="new-price">$2.49</span>
+
+                            <span class="old-price">$2.99</span>
+
+                        </div>
+
+                        <button class="btn btn-success w-100 mt-3">
+
+                            <i class="bi bi-cart-plus"></i>
+
+                            Add To Cart
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Product 3 -->
+
+            <div class="col-lg-3 col-md-6">
+
+                <div class="product-card">
+
+                    <span class="discount-badge">
+
+                        -30%
+
+                    </span>
+
+                    <button class="wishlist-btn">
+
+                        <i class="bi bi-heart"></i>
+
+                    </button>
+
+                    <img
+                        src="https://placehold.co/300x300?text=Fresh+Bread"
+                        class="img-fluid product-image"
+                        alt="Bread">
+
+                    <div class="product-content">
+
+                        <small class="product-category">
+
+                            Bakery
+
+                        </small>
+
+                        <h5>
+
+                            Fresh Bread
+
+                        </h5>
+
+                        <div class="product-rating">
+
+                            ⭐⭐⭐⭐☆
+
+                            <span>(27)</span>
+
+                        </div>
+
+                        <div class="product-price">
+
+                            <span class="new-price">$3.49</span>
+
+                            <span class="old-price">$4.99</span>
+
+                        </div>
+
+                        <button class="btn btn-success w-100 mt-3">
+
+                            <i class="bi bi-cart-plus"></i>
+
+                            Add To Cart
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Product 4 -->
+
+            <div class="col-lg-3 col-md-6">
+
+                <div class="product-card">
+
+                    <span class="discount-badge">
+
+                        -25%
+
+                    </span>
+
+                    <button class="wishlist-btn">
+
+                        <i class="bi bi-heart"></i>
+
+                    </button>
+
+                    <img
+                        src="https://placehold.co/300x300?text=Orange+Juice"
+                        class="img-fluid product-image"
+                        alt="Juice">
+
+                    <div class="product-content">
+
+                        <small class="product-category">
+
+                            Drinks
+
+                        </small>
+
+                        <h5>
+
+                            Orange Juice
+
+                        </h5>
+
+                        <div class="product-rating">
+
+                            ⭐⭐⭐⭐⭐
+
+                            <span>(51)</span>
+
+                        </div>
+
+                        <div class="product-price">
+
+                            <span class="new-price">$6.99</span>
+
+                            <span class="old-price">$8.99</span>
+
+                        </div>
+
+                        <button class="btn btn-success w-100 mt-3">
+
+                            <i class="bi bi-cart-plus"></i>
+
+                            Add To Cart
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==========================================
+     SPECIAL OFFER
+========================================== -->
+
+<section class="offer-section">
+
+    <div class="container">
+
+        <div class="offer-wrapper">
+
+            <div class="row align-items-center">
+
+                <!-- Left -->
+
+                <div class="col-lg-7">
+
+                    <span class="offer-badge">
+
+                        🔥 Limited Time Offer
+
+                    </span>
+
+                    <h2 class="offer-title">
+
+                        Save Up To
+                        <span>50% OFF</span>
+
+                        On Fresh Groceries
+
+                    </h2>
+
+                    <p class="offer-text">
+
+                        Get amazing discounts on fruits,
+                        vegetables, beverages, dairy products
+                        and much more.
+
+                    </p>
+
+                    <!-- Countdown -->
+
+                    <div class="countdown">
+
+                        <div class="time-box">
+
+                            <h3 id="days">
+
+                                00
+
+                            </h3>
+
+                            <span>Days</span>
+
+                        </div>
+
+                        <div class="time-box">
+
+                            <h3 id="hours">
+
+                                00
+
+                            </h3>
+
+                            <span>Hours</span>
+
+                        </div>
+
+                        <div class="time-box">
+
+                            <h3 id="minutes">
+
+                                00
+
+                            </h3>
+
+                            <span>Minutes</span>
+
+                        </div>
+
+                        <div class="time-box">
+
+                            <h3 id="seconds">
+
+                                00
+
+                            </h3>
+
+                            <span>Seconds</span>
+
+                        </div>
+
+                    </div>
+
+                    <a href="shop.html"
+
+                       class="btn btn-light btn-lg mt-4">
+
+                        Shop Now
+
+                    </a>
+
+                </div>
+
+                <!-- Right -->
+
+                <div class="col-lg-5 text-center">
+
+                    <img
+
+                    src="https://placehold.co/500x500?text=Special+Offer"
+
+                    class="img-fluid offer-image"
+
+                    alt="Offer">
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ==========================================
+     WHY CHOOSE US
+========================================== -->
+
+<section class="why-us-section">
+
+    <div class="container">
+
+        <div class="section-title text-center">
+
+            <span class="section-badge">
+                Why Choose FreshMart
+            </span>
+
+            <h2>Why Customers Love Us</h2>
+
+            <p>
+                We provide high-quality groceries with fast delivery and excellent customer service.
+            </p>
+
+        </div>
+
+        <div class="row g-4">
+
+            <!-- Card 1 -->
+            <div class="col-lg-3 col-md-6">
+
+                <div class="why-card">
+
+                    <div class="why-icon">
+
+                        <i class="bi bi-truck"></i>
+
+                    </div>
+
+                    <h4>Free Delivery</h4>
+
+                    <p>
+                        Free delivery on orders over $50 with fast doorstep service.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- Card 2 -->
+            <div class="col-lg-3 col-md-6">
+
+                <div class="why-card">
+
+                    <div class="why-icon">
+
+                        <i class="bi bi-shield-check"></i>
+
+                    </div>
+
+                    <h4>Secure Payment</h4>
+
+                    <p>
+                        Your payment information is protected with secure encryption.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- Card 3 -->
+            <div class="col-lg-3 col-md-6">
+
+                <div class="why-card">
+
+                    <div class="why-icon">
+
+                        <i class="bi bi-basket2-fill"></i>
+
+                    </div>
+
+                    <h4>Fresh Products</h4>
+
+                    <p>
+                        Daily fresh vegetables, fruits, dairy and groceries.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- Card 4 -->
+            <div class="col-lg-3 col-md-6">
+
+                <div class="why-card">
+
+                    <div class="why-icon">
+
+                        <i class="bi bi-headset"></i>
+
+                    </div>
+
+                    <h4>24/7 Support</h4>
+
+                    <p>
+                        Friendly customer support available whenever you need help.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section><!-- ==========================================
+     POPULAR BRANDS
+========================================== -->
+
+<section class="brands-section">
+
+    <div class="container">
+
+        <div class="section-title text-center">
+
+            <span class="section-badge">
+
+                Trusted Brands
+
+            </span>
+
+            <h2>
+
+                Shop By Popular Brands
+
+            </h2>
+
+            <p>
+
+                We work with the world's leading grocery brands.
+
+            </p>
+
+        </div>
+
+        <div class="brands-slider">
+
+            <div class="brands-track">
+
+                <!-- Brand 1 -->
+                <div class="brand-card">
+
+                    <img
+                        src="https://placehold.co/180x90?text=Nestle"
+                        alt="Nestle">
+
+                </div>
+
+                <!-- Brand 2 -->
+                <div class="brand-card">
+
+                    <img
+                        src="https://placehold.co/180x90?text=Coca-Cola"
+                        alt="Coca Cola">
+
+                </div>
+
+                <!-- Brand 3 -->
+                <div class="brand-card">
+
+                    <img
+                        src="https://placehold.co/180x90?text=Pepsi"
+                        alt="Pepsi">
+
+                </div>
+
+                <!-- Brand 4 -->
+                <div class="brand-card">
+
+                    <img
+                        src="https://placehold.co/180x90?text=Unilever"
+                        alt="Unilever">
+
+                </div>
+
+                <!-- Brand 5 -->
+                <div class="brand-card">
+
+                    <img
+                        src="https://placehold.co/180x90?text=Danone"
+                        alt="Danone">
+
+                </div>
+
+                <!-- Duplicate for Infinite Scroll -->
+
+                <div class="brand-card">
+
+                    <img
+                        src="https://placehold.co/180x90?text=Nestle"
+                        alt="Nestle">
+
+                </div>
+
+                <div class="brand-card">
+
+                    <img
+                        src="https://placehold.co/180x90?text=Coca-Cola"
+                        alt="Coca Cola">
+
+                </div>
+
+                <div class="brand-card">
+
+                    <img
+                        src="https://placehold.co/180x90?text=Pepsi"
+                        alt="Pepsi">
+
+                </div>
+
+                <div class="brand-card">
+
+                    <img
+                        src="https://placehold.co/180x90?text=Unilever"
+                        alt="Unilever">
+
+                </div>
+
+                <div class="brand-card">
+
+                    <img
+                        src="https://placehold.co/180x90?text=Danone"
+                        alt="Danone">
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section><!-- ==========================================
+     TESTIMONIALS
+========================================== -->
+
+<section class="testimonial-section">
+
+    <div class="container">
+
+        <div class="section-title text-center">
+
+            <span class="section-badge">
+
+                Customer Reviews
+
+            </span>
+
+            <h2>
+
+                What Our Customers Say
+
+            </h2>
+
+            <p>
+
+                Thousands of happy customers shop with us every week.
+
+            </p>
+
+        </div>
+
+        <div id="testimonialCarousel"
+             class="carousel slide"
+             data-bs-ride="carousel"
+             data-bs-interval="4000">
+
+            <div class="carousel-inner">
+
+                <!-- Review 1 -->
+
+                <div class="carousel-item active">
+
+                    <div class="testimonial-card">
+
+                        <img
+                            src="https://placehold.co/120x120?text=User"
+                            class="testimonial-img"
+                            alt="Customer">
+
+                        <h4>
+
+                            Sarah Johnson
+
+                        </h4>
+
+                        <small>
+
+                            Regular Customer
+
+                        </small>
+
+                        <div class="stars">
+
+                            ⭐⭐⭐⭐⭐
+
+                        </div>
+
+                        <p>
+
+                            FreshMart always delivers fresh groceries on time.
+                            The vegetables are always fresh and the prices are excellent.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <!-- Review 2 -->
+
+                <div class="carousel-item">
+
+                    <div class="testimonial-card">
+
+                        <img
+                            src="https://placehold.co/120x120?text=User"
+                            class="testimonial-img"
+                            alt="Customer">
+
+                        <h4>
+
+                            Michael Smith
+
+                        </h4>
+
+                        <small>
+
+                            Premium Member
+
+                        </small>
+
+                        <div class="stars">
+
+                            ⭐⭐⭐⭐⭐
+
+                        </div>
+
+                        <p>
+
+                            Amazing service with very fast delivery.
+                            The app and website are extremely easy to use.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <!-- Review 3 -->
+
+                <div class="carousel-item">
+
+                    <div class="testimonial-card">
+
+                        <img
+                            src="https://placehold.co/120x120?text=User"
+                            class="testimonial-img"
+                            alt="Customer">
+
+                        <h4>
+
+                            Emily Brown
+
+                        </h4>
+
+                        <small>
+
+                            Happy Customer
+
+                        </small>
+
+                        <div class="stars">
+
+                            ⭐⭐⭐⭐⭐
+
+                        </div>
+
+                        <p>
+
+                            Excellent customer support and premium quality products.
+                            Highly recommended for online grocery shopping.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Controls -->
+
+            <button class="carousel-control-prev"
+
+                    type="button"
+
+                    data-bs-target="#testimonialCarousel"
+
+                    data-bs-slide="prev">
+
+                <span class="carousel-control-prev-icon"></span>
+
+            </button>
+
+            <button class="carousel-control-next"
+
+                    type="button"
+
+                    data-bs-target="#testimonialCarousel"
+
+                    data-bs-slide="next">
+
+                <span class="carousel-control-next-icon"></span>
+
+            </button>
+
+        </div>
+
+    </div>
+
+</section><!-- ==========================================
+     LATEST BLOG
+========================================== -->
+
+<section class="blog-section py-5">
+
+    <div class="container">
+
+        <div class="section-title text-center">
+
+            <span class="section-badge">
+
+                Healthy Living
+
+            </span>
+
+            <h2>
+
+                Latest Articles
+
+            </h2>
+
+            <p>
+
+                Healthy tips, recipes and grocery guides for your family.
+
+            </p>
+
+        </div>
+
+        <div class="row g-4">
+
+            <!-- Blog 1 -->
+
+            <div class="col-lg-4 col-md-6">
+
+                <article class="blog-card">
+
+                    <img
+                        src="https://placehold.co/600x400?text=Healthy+Food"
+                        class="img-fluid blog-image"
+                        alt="Blog">
+
+                    <div class="blog-content">
+
+                        <span class="blog-category">
+
+                            Nutrition
+
+                        </span>
+
+                        <h4>
+
+                            10 Healthy Foods You Should Eat Every Day
+
+                        </h4>
+
+                        <p>
+
+                            Learn which everyday foods provide the most vitamins and minerals.
+
+                        </p>
+
+                        <div class="blog-footer">
+
+                            <small>
+
+                                📅 Aug 7, 2026
+
+                            </small>
+
+                            <a href="#">
+
+                                Read More →
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+            <!-- Blog 2 -->
+
+            <div class="col-lg-4 col-md-6">
+
+                <article class="blog-card">
+
+                    <img
+                        src="https://placehold.co/600x400?text=Fresh+Vegetables"
+                        class="img-fluid blog-image"
+                        alt="Blog">
+
+                    <div class="blog-content">
+
+                        <span class="blog-category">
+
+                            Vegetables
+
+                        </span>
+
+                        <h4>
+
+                            How To Keep Vegetables Fresh Longer
+
+                        </h4>
+
+                        <p>
+
+                            Easy storage methods to keep vegetables crisp and reduce waste.
+
+                        </p>
+
+                        <div class="blog-footer">
+
+                            <small>
+
+                                📅 Aug 5, 2026
+
+                            </small>
+
+                            <a href="#">
+
+                                Read More →
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+            <!-- Blog 3 -->
+
+            <div class="col-lg-4 col-md-6">
+
+                <article class="blog-card">
+
+                    <img
+                        src="https://placehold.co/600x400?text=Organic+Life"
+                        class="img-fluid blog-image"
+                        alt="Blog">
+
+                    <div class="blog-content">
+
+                        <span class="blog-category">
+
+                            Organic
+
+                        </span>
+
+                        <h4>
+
+                            Why Organic Foods Are Becoming More Popular
+
+                        </h4>
+
+                        <p>
+
+                            Discover the benefits of organic groceries and healthier living.
+
+                        </p>
+
+                        <div class="blog-footer">
+
+                            <small>
+
+                                📅 Aug 1, 2026
+
+                            </small>
+
+                            <a href="#">
+
+                                Read More →
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+
+<!-- ==========================================
+     FOOTER
+========================================== -->
+
+<footer class="footer">
+
+    <div class="container">
+
+        <div class="row g-5">
+
+            <!-- Company -->
+
+            <div class="col-lg-4">
+
+                <h2 class="footer-logo">
+
+                    Fresh<span>Mart</span>
+
+                </h2>
+
+                <p class="footer-text">
+
+                    FreshMart delivers fresh groceries, vegetables,
+                    fruits, dairy products and daily essentials
+                    directly to your doorstep.
+
+                </p>
+
+                <div class="footer-social">
+
+                    <a href="#"><i class="bi bi-facebook"></i></a>
+
+                    <a href="#"><i class="bi bi-instagram"></i></a>
+
+                    <a href="#"><i class="bi bi-twitter-x"></i></a>
+
+                    <a href="#"><i class="bi bi-youtube"></i></a>
+
+                </div>
+
+            </div>
+
+            <!-- Quick Links -->
+
+            <div class="col-lg-2 col-md-6">
+
+                <h5>Quick Links</h5>
+
+                <ul>
+
+                    <li><a href="#">Home</a></li>
+
+                    <li><a href="#">Shop</a></li>
+
+                    <li><a href="#">Categories</a></li>
+
+                    <li><a href="#">About</a></li>
+
+                    <li><a href="#">Contact</a></li>
+
+                </ul>
+
+            </div>
+
+            <!-- Categories -->
+
+            <div class="col-lg-2 col-md-6">
+
+                <h5>Categories</h5>
+
+                <ul>
+
+                    <li><a href="#">Fruits</a></li>
+
+                    <li><a href="#">Vegetables</a></li>
+
+                    <li><a href="#">Bakery</a></li>
+
+                    <li><a href="#">Dairy</a></li>
+
+                    <li><a href="#">Beverages</a></li>
+
+                </ul>
+
+            </div>
+
+            <!-- Newsletter -->
+
+            <div class="col-lg-4">
+
+                <h5>Newsletter</h5>
+
+                <p>
+
+                    Subscribe to receive offers and grocery updates.
+
+                </p>
+
+                <form class="newsletter-form">
+
+                    <input
+                        type="email"
+                        class="form-control"
+                        placeholder="Enter your email">
+
+                    <button
+                        class="btn btn-success mt-3 w-100">
+
+                        Subscribe
+
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+        <hr>
+
+        <div class="footer-bottom">
+
+            <p>
+
+                © 2026 FreshMart. All Rights Reserved.
+
+            </p>
+
+            <div class="payment-icons">
+
+                <i class="bi bi-credit-card"></i>
+
+                <i class="bi bi-paypal"></i>
+
+                <i class="bi bi-wallet2"></i>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</footer>
+
+<!-- Back To Top -->
+
+<button id="backToTop">
+
+    <i class="bi bi-arrow-up"></i>
+
+</button>
+
+
+<section class="featured-products">
+
+    <div class="container">
+
+        <div class="section-title text-center">
+
+            <h2>Featured Products</h2>
+
+            <p>Fresh products selected for you</p>
+
+        </div>
+
+        <div class="row" id="featuredProducts"></div>
+
+    </div>
+
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Your JS -->
+    <script src="js/app.js"></script>
+    <script src="js/products.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/auth.js"></script><!-- JavaScript -->
+
+<script src="js/api.js"></script>
+
+<script src="js/products.js"></script>
+
+<script src="js/shop.js"></script>
+    
+</body>
+</html>
